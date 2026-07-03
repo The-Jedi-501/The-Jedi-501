@@ -2,11 +2,11 @@
 
 Undergraduate at UMass Dartmouth studying Computer Engineering and Electrical Engineering. Interested in embedded systems, robotics, and defense applications.
 
-Here's a list of what I've done, categorized by programming language, as well as my involvement in some research, and when projects were built, so I have a timeline of my skills developing over time as well as having the project of the respective language getting added on top to see most relevant project, hope you enjoy
+Here's a list of what I've done, categorized by programming language, as well as my involvement in some research, and when projects were built, so I have a timeline of my skills developing over time as well as having the project of the respective language getting added on top to see most relevant project, hope you enjoy.
 
-(For hardware, I plan on posting the Arduino code as well as a picture and video of the working final circuit(s))
+(For hardware, I plan on posting the Arduino code for example as well as a picture and video of the working final circuit(s))
 
-Future me add : add all my rf stuff from design also just putting all my projects here rn so its easier for later when i make a real portoflio, also a currently building so it looks fresh
+Future me add: add all my rf stuff from design also just putting all my projects here rn so its easier for later when i make a real portoflio, also a currently building so it looks fresh
 
 ---
 ## Under Construction, no real date for when they're done:
