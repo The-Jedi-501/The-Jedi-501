@@ -9,6 +9,11 @@ Here's a list of what I've done, categorized by programming language, as well as
 Future me add : add all my rf stuff from design also just putting all my projects here rn so its easier for later when i make a real portoflio, also a currently building so it looks fresh
 
 ---
+## Under Construction, no real date for when they're done:
+| Language | Project in question | 
+| --- | --- |
+| [Star Wars Battles - Advanced with Visuals](https://github.com/The-Jedi-501/Star-Wars_V2_With_Visuals_via_SFML) |
+
 
 ## C Projects: 
 | Repo | Description | Reason for building | When it was built |
