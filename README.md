@@ -12,7 +12,7 @@ Future me add : add all my rf stuff from design also just putting all my project
 ## Under Construction, no real date for when they're done:
 | Language | Project in question | 
 | --- | --- |
-| [Star Wars Battles - Advanced with Visuals](https://github.com/The-Jedi-501/Star-Wars_V2_With_Visuals_via_SFML) |
+| C++ | [Star Wars Battles - Advanced with Visuals](https://github.com/The-Jedi-501/Star-Wars_V2_With_Visuals_via_SFML) |
 
 
 ## C Projects: 
