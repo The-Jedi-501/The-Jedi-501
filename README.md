@@ -47,6 +47,7 @@ Future me add: add all my rf stuff from design also just putting all my projects
 | [UUV Defender Agent 1 - Patrol Demo](https://github.com/The-Jedi-501/Research-UUV-Defender-Agent1-Demo) | Be able to demo the UUV moving from point A to B | Team-based Research Project | End of Freshman Year, Summer Research | 
 | [UUV Defender Agent 2 - Sacrificial Decoy Demo](https://github.com/The-Jedi-501/Research-UUV-Defender-Agent2-Decoy-Demo) | Goal was to be able to have a decoy that would lure away a seeker from a target | Team-based Research Project | End of Freshman Year, Summer Research | 
 | [UUV Defender Agent 3 - Hunter Demo](https://github.com/The-Jedi-501/Research-UUV-Defender-Agent3-Hunter-Demo) | Goal was to be able to simulate a way to follow a given seeker as it makes its way to the designated location, as well as updating the location along the way | Team-based Research Project | End of Freshman Year, Summer Research | 
+| [UUV Genetic Algorithm - Demo](https://github.com/The-Jedi-501/UUV-Genetic-Algorithm-Demo-) | Goal was to learn and understand the GA algorithm | Team-based Research Project | End of Freshman Year, Summer Research | 
 
 
 *CE/EE @ UMass Dartmouth — Learning one day at a time*
