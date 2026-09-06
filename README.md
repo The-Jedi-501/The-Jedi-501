@@ -38,7 +38,7 @@ Future me add: add all my rf stuff from design also just putting all my projects
 ## Embedded Projects *(coming soon)*:
 | Project | Description | Reason for building | When it was built |
 |---|---|---|---|
-| [Matrix Media](https://github.com/The-Jedi-501/Matrix-Media) | [Displays currently playing music in a CD/ART versions as well as a time screen] | Personal Project | End of Freshman Year, Summer Project still in progreess Sophmore year |
+| [Matrix Media](https://github.com/The-Jedi-501/Matrix-Media) | Displays currently playing music in a CD/ART versions as well as a time screen | Personal Project | End of Freshman Year, Summer Project still in progress Sophmore year |
 
 
 
