@@ -12,7 +12,7 @@ Future me add: add all my rf stuff from design also just putting all my projects
 ## Under Construction, no real date for when they're done:
 | Language | Project in question | 
 | --- | --- |
-| C++ | [Star Wars Battles - Advanced with Visuals](https://github.com/The-Jedi-501/Star-Wars_V2_With_Visuals_via_SFML) |
+| [Matrix Media](https://github.com/The-Jedi-501/Matrix-Media) | [Displays currently playing music in a CD/ART versions as well as a time screen] | Personal Project | End of Freshman Year, Summer Project still in progreess Sophmore year |
 
 
 ## C Projects: 
@@ -35,9 +35,10 @@ Future me add: add all my rf stuff from design also just putting all my projects
 | [To-do-tasks](https://github.com/The-Jedi-501/To-do-tasks-) | Task priority tracker | Personal Project | End of Freshman Year, Summer Project |
 
 
-## Hardware Projects *(coming soon)*:
+## Embedded Projects *(coming soon)*:
 | Project | Description | Reason for building | When it was built |
 |---|---|---|---|
+| [Matrix Media](https://github.com/The-Jedi-501/Matrix-Media) | [Displays currently playing music in a CD/ART versions as well as a time screen] | Personal Project | End of Freshman Year, Summer Project still in progreess Sophmore year |
 
 
 
