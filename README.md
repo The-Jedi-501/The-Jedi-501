@@ -35,11 +35,16 @@ Future me add: add all my rf stuff from design also just putting all my projects
 | [To-do-tasks](https://github.com/The-Jedi-501/To-do-tasks-) | Task priority tracker | Personal Project | End of Freshman Year, Summer Project |
 
 
+## Cybersecurity Projects:
+| Project | Description | Reason for building | When it was built |
+|---|---|---|---|
+| [Understanding Virus'](https://github.com/The-Jedi-501/Matrix-Media](https://github.com/The-Jedi-501/Understanding-the-danger-of-malware-in-a-fun-environment) | A non dangerous virus meant to be show and understand virus' and how easy they can be made and affect another persons device | End of semester proeject | End of fall Sophomore semester Year |
+
+
 ## Embedded Projects *(coming soon)*:
 | Project | Description | Reason for building | When it was built |
 |---|---|---|---|
 | [Matrix Media](https://github.com/The-Jedi-501/Matrix-Media) | Displays currently playing music in a CD/ART versions as well as a time screen | Personal Project | End of Freshman Year, Summer Project still in progress Sophmore year |
-
 
 
 ## Research Projects:
